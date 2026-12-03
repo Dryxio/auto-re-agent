@@ -254,6 +254,15 @@ llm:
 
 Set `OPENAI_API_KEY` or `RE_AGENT_LLM_API_KEY`.
 
+For example, [Morse](https://trymorse.ai/inference) serves uncensored open-weight models through an OpenAI-compatible API:
+
+```yaml
+llm:
+  provider: openai-compat
+  model: z-ai/glm-5.3-uncensored
+  base_url: https://inference.trymorse.ai/v1
+```
+
 ### Codex CLI
 
 ```yaml
