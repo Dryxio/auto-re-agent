@@ -4,6 +4,7 @@
 [![Python](https://img.shields.io/pypi/pyversions/auto-re-agent)](https://pypi.org/project/auto-re-agent/)
 [![CI](https://github.com/Dryxio/reagent/actions/workflows/ci.yml/badge.svg)](https://github.com/Dryxio/reagent/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Listed on Reversed with AI](https://reversedwithai.com/badge.svg)](https://reversedwithai.com/p/gta-san-andreas-reagent)
 
 ReAgent is an open-source AI reverse-engineering agent that uses Ghidra
 and LLMs—including Claude, Codex, and OpenAI-compatible models—to reconstruct
